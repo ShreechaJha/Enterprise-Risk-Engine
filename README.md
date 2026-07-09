@@ -1,9 +1,10 @@
 # Enterprise Risk Engine: ML-Powered Prediction & Mitigation Platform
 
-![Python](https://img.shields.io/badge/Python-3.10%2B-blue)
+![Python](https://img.shields.io/badge/Python-3.12-blue)
 ![Streamlit](https://img.shields.io/badge/Streamlit-Framework-FF4B4B)
 ![LightGBM](https://img.shields.io/badge/LightGBM-Gradient%20Boosting-green)
 ![PyTorch](https://img.shields.io/badge/PyTorch-Deep%20Learning-EE4C2C)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Click%20Here-success?style=for-the-badge&logo=streamlit)](https://enterprise-risk-engine-i3zbesy3djlcamdwt266zf.streamlit.app/)
 ![Status](https://img.shields.io/badge/Status-Production%20Ready-success)
 
 ## 📌 Overview
